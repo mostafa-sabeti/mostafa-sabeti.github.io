@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css" type="text/css" media="all">
+    <link rel="stylesheet" href="css/bootstrap.rtl.min.css" type="text/css" media="all">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css" type="text/css" media="all">
+    <!-- TemplateBeginEditable name="TitleRegion" -->TitleRegion<!-- TemplateEndEditable -->
+</head>
+<body>
+    <div class="container-fluid px-0">
+    <header class="position-sticky top-0">
+    <nav class="navbar navbar-expand-lg navbar-light p-0">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="https://mostafa-sabeti.github.io/">
+           <div class="site-logo m-0">مصطفی ثابتی</div>
+           <div class="slogan d-none d-lg-block">برنامه نویس، توسعه گر وب، متخصص وردپرس و سئو</div>
+        </a>
+	<button id="hamburgerBtn" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+           <span></span>
+           <span></span>
+           <span></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto ms-lg-5 gap-lg-5">
+                <li class="nav-item">
+                   <a class="nav-link" href="index.html#specialties">
+                       تخصص ها
+                   </a>
+                </li>
+                <li class="nav-item">
+                   <a class="nav-link" href="index.html#projects">
+                       نمونه پروژه ها
+                   </a>
+                </li>
+                <li class="nav-item">
+                   <a class="nav-link" href="index.html#cooperation">
+                       چرا همکاری با من؟
+                   </a>
+                </li>
+                <li class="nav-item">
+                   <a class="nav-link" href="index.html#communication">
+                       راه های ارتباطی
+                   </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    </nav>
+    </header>
+    <!-- TemplateBeginEditable name="MainRegion" -->MainRegion<!-- TemplateEndEditable -->
+    <footer>
+      <div class="row pt-3 bg-footer">
+      <section class="footer-about mx-3">
+         <strong>مصطفی ثابتی – متخصص طراحی سایت وردپرس و سئو</strong>
+         <p>طراحی سایت های سریع، امن و سئو محور با تمرکز بر رشد واقعی کسب وکار</p>
+      </section>
+      <div class="row px-5">
+      <nav class="footer-services col-lg-3 col-md-6 col-sm-12">
+         <ul class="list-unstyled"><li>
+         طراحی سایت وردپرس
+         </li><li>
+         طراحی سایت فروشگاهی (ووکامرس)         
+         </li><li>
+         سئو سایت وردپرسی
+         </li><li>
+         بهینه سازی سرعت سایت
+         </li><li>
+         مشاوره سئو و دیجیتال مارکتینگ
+         </li></ul>
+      </nav>
+      <nav class="footer-links col-lg-3 col-md-6 col-sm-12">
+         <ul class="list-unstyled"><li>
+            <a href="./">صفحه اصلی</a>
+         </li><li>
+            <a href="./about.html">درباره من</a>
+         </li><li>
+			 <a href="./services.html">  خدمات  </a>
+         </li><li>
+			 <a href="./sampleworks.html">  نمونه کارها </a> 
+         </li><li>
+			 <a href="./contact.html">  تماس با من  </a>
+         </li></ul>
+      </nav>
+      <section id="communication" class="footer-contact col-lg-3 col-md-6 col-sm-12">
+           <div><i class="bi bi-envelope"></i> <span class="ms-1">sabeti2020@gmail.com </span> </div>
+           <div><i class="bi bi-telephone"></i> <span class="ms-1">09017354035 </span> </div>
+           <div><i class="bi bi-telegram"></i> <span class="ms-1">09134354035 </span> </div>
+      </section>
+      <section class="footer-social col-lg-3 col-md-6 col-sm-12">
+           <div><a href="mostafa-sabeti.github.io"><i class="bi bi-github"></i> <span class="ms-1">mostafa-sabeti.github.io</span> </a></div>
+      </section>
+      </div>
+      </div>
+      <div class="bg-dark footer-copy py-3 text-center text-light">
+        © 2026 – طراحی و توسعه توسط Mostafa Sabeti. 
+        WordPress &amp; SEO Specialist
+      </div>    
+	</footer>
+    </div>
+    <script type="text/javascript" src="./js/bootstrap.bundle.min.js"></script>
+    <script type="text/javascript" src="./scripts.js"></script>
+</body>
+</html>
+

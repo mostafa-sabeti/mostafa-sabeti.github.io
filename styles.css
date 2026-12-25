@@ -1,22 +1,137 @@
 :root{
     --primary-color: #1E293B;
-    --primary-second-color: #2d4b64;
+    --primary-second-color: #6c9eca;
     --secondary-color: #F8FAFC;
     --neutral-color: #111827;
-    --accent-color: #22C55E;
+    --accent-color: #F97316;
 }
 @font-face {
     font-family: BYekan;
     src: url(fonts/BYekan+_0.ttf);
 }
-
+html{
+   scroll-behavior: smooth;
+   overflow-x: hidden;
+}
 body{
    text-align:right;
    direction: rtl;
    font-family: BYekan,Tahoma;
 }
-
-body>.container-fluid{
+body>div.container-fluid{
     background: radial-gradient(ellipse at top center, var(--primary-second-color), var(--primary-color));
     min-height: 100vh;
 }
+.bg-footer{
+	box-shadow: inset 0 2px 5px rgba(255,255,255,0.25);
+	background: radial-gradient(ellipse at bottom center, var(--primary-second-color), var(--primary-color));
+}
+.site-logo{
+   font-size: 32px;
+}
+#specialties,#cooperation{
+   background: rgba(255,255,255,0.04);
+}
+div.container-fluid .row{
+   color: var(--secondary-color) !important;
+   font-family: BYekan,Tahoma !important;
+}
+div.container-fluid .row a{
+   color: var(--secondary-color) !important;
+}
+div.container-fluid .row a:hover{
+   color: var(--accent-color) !important;
+}
+nav.navbar{
+   box-shadow: 0 2px 5px rgba(255,255,255,0.25);
+   background: var(--primary-color);
+   color: var(--primary-color);
+}
+h1{
+    font-size: 1.5rem !important;
+}
+h2{
+    font-size: 1.3rem !important;
+}
+h3{
+    font-size: 1.1rem !important;
+}
+h4{
+    font-size: 1rem !important;
+}
+h5{
+    font-size: 0.8rem !important;
+}
+h6{
+    font-size: 0.6rem !important;
+}
+p{
+    text-align:justify;
+}
+.text-justified{
+   text-align: justify;
+}
+.navbar-brand div.slogan{
+    font-size:0.8rem;
+}
+nav.navbar a{
+   color: var(--secondary-color) !important;
+   text-decoration: none !important;
+   font-family: BYekan, Tahoma;
+}
+nav.navbar .navbar-nav a{
+   position: relative;
+}
+nav.navbar .navbar-nav a:hover{
+   color: var(--accent-color) !important;
+}
+nav.navbar .navbar-nav a::after{
+   content:'';
+   position: absolute;
+   bottom:0;
+   left:50%;
+   width:0;
+   height:2px;
+   background: var(--accent-color);
+   transition:all 0.3s ease;
+   transform: translateX(-50%);
+}
+nav.navbar .navbar-nav a:hover::after{
+   width:100%;
+}
+
+.navbar-toggler {
+  width: 42px;
+  height: 42px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  border-color: var(--secondary-color) !important;
+}
+
+.navbar-toggler span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: var(--secondary-color);
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* حالت فعال (ضربدر) */
+.navbar-toggler.active span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.navbar-toggler.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar-toggler.active span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
